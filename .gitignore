@@ -7,6 +7,12 @@ todo.md
 ai_agents_course/final_project/ai_agent_step_by_step/04_agent/workspace/
 ai_agents_course/final_project/ai_agent_step_by_step/04_agent/rag_storage/
 
+# agents_harness (курс 2026): артефакты работы студентов, не экспортируются и не трекаются
+agents_harness/**/logs/
+agents_harness/**/adapters/
+agents_harness/**/*.safetensors
+agents_harness/**/.ipynb_checkpoints/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -242,3 +248,6 @@ ai_agents_course/topic_2_agents/example_4_mcp_route_agents/kaggle-mcp/
 
 # JSON — дампы/результаты/сэмплы локально (не в репозитории)
 **/*.json
+
+# agents_harness: данные семинаров и якоря экспорта (.exported.json) — трекаем
+!agents_harness/**/*.json
