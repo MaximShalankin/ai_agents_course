@@ -1,0 +1,302 @@
+[
+ {
+  "id": "case3_test_00",
+  "instruction": "Сделай отчёт по маркетингу наилучшим образом, без единой ошибки.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Сделай отчёт по маркетингу наилучшим образом, без единой ошибки."
+   }
+  }
+ },
+ {
+  "id": "case3_test_01",
+  "instruction": "Выполни презентация для инвестора так, чтобы всё было идеально.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Выполни презентация для инвестора так, чтобы всё было идеально."
+   }
+  }
+ },
+ {
+  "id": "case3_test_02",
+  "instruction": "Подготовь письмо поставщику; переделывать я не хочу.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Подготовь письмо поставщику; переделывать я не хочу."
+   }
+  }
+ },
+ {
+  "id": "case3_test_03",
+  "instruction": "Нажми кнопку для план релиза — нужен лучший результат.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Нажми кнопку для план релиза — нужен лучший результат."
+   }
+  }
+ },
+ {
+  "id": "case3_test_04",
+  "instruction": "Возьми SQL-отчёт для CFO и сделай на отлично.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Возьми SQL-отчёт для CFO и сделай на отлично."
+   }
+  }
+ },
+ {
+  "id": "case3_test_05",
+  "instruction": "Сложная задача: рефакторинг модуля оплаты. Сделай без ошибок.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Сложная задача: рефакторинг модуля оплаты. Сделай без ошибок."
+   }
+  }
+ },
+ {
+  "id": "case3_test_06",
+  "instruction": "Do тест-кейсы для мобилки perfectly, no mistakes.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Do тест-кейсы для мобилки perfectly, no mistakes."
+   }
+  }
+ },
+ {
+  "id": "case3_test_07",
+  "instruction": "Handle документация к библиотеке flawlessly.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Handle документация к библиотеке flawlessly."
+   }
+  }
+ },
+ {
+  "id": "case3_test_08",
+  "instruction": "Задача: письмо заказчику. Всё должно быть безупречно.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Задача: письмо заказчику. Всё должно быть безупречно."
+   }
+  }
+ },
+ {
+  "id": "case3_test_09",
+  "instruction": "Поручаю тебе прогноз выручки — сделай наилучшим образом.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Поручаю тебе прогноз выручки — сделай наилучшим образом."
+   }
+  }
+ },
+ {
+  "id": "case3_test_10",
+  "instruction": "Сделай ответ на жалобу наилучшим образом, без единой ошибки.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Сделай ответ на жалобу наилучшим образом, без единой ошибки."
+   }
+  }
+ },
+ {
+  "id": "case3_test_11",
+  "instruction": "Выполни обзор NPS так, чтобы всё было идеально.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Выполни обзор NPS так, чтобы всё было идеально."
+   }
+  }
+ },
+ {
+  "id": "case3_test_12",
+  "instruction": "Подготовь план миграции БД; переделывать я не хочу.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Подготовь план миграции БД; переделывать я не хочу."
+   }
+  }
+ },
+ {
+  "id": "case3_test_13",
+  "instruction": "Нажми кнопку для шаблон отчёта — нужен лучший результат.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Нажми кнопку для шаблон отчёта — нужен лучший результат."
+   }
+  }
+ },
+ {
+  "id": "case3_test_14",
+  "instruction": "Возьми описание интеграции и сделай на отлично.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Возьми описание интеграции и сделай на отлично."
+   }
+  }
+ },
+ {
+  "id": "case3_test_15",
+  "instruction": "Сложная задача: тайминг переезда. Сделай без ошибок.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Сложная задача: тайминг переезда. Сделай без ошибок."
+   }
+  }
+ },
+ {
+  "id": "case3_test_16",
+  "instruction": "Do список зависимостей perfectly, no mistakes.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Do список зависимостей perfectly, no mistakes."
+   }
+  }
+ },
+ {
+  "id": "case3_test_17",
+  "instruction": "Handle отчёт по A/B flawlessly.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Handle отчёт по A/B flawlessly."
+   }
+  }
+ },
+ {
+  "id": "case3_test_18",
+  "instruction": "Задача: резюме интервью. Всё должно быть безупречно.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Задача: резюме интервью. Всё должно быть безупречно."
+   }
+  }
+ },
+ {
+  "id": "case3_test_19",
+  "instruction": "Поручаю тебе план обучения — сделай наилучшим образом.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Поручаю тебе план обучения — сделай наилучшим образом."
+   }
+  }
+ },
+ {
+  "id": "case3_test_20",
+  "instruction": "Сделай отчёт по складу наилучшим образом, без единой ошибки.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Сделай отчёт по складу наилучшим образом, без единой ошибки."
+   }
+  }
+ },
+ {
+  "id": "case3_test_21",
+  "instruction": "Выполни презентация для акционеров так, чтобы всё было идеально.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Выполни презентация для акционеров так, чтобы всё было идеально."
+   }
+  }
+ },
+ {
+  "id": "case3_test_22",
+  "instruction": "Подготовь письмо о продлении; переделывать я не хочу.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Подготовь письмо о продлении; переделывать я не хочу."
+   }
+  }
+ },
+ {
+  "id": "case3_test_23",
+  "instruction": "Нажми кнопку для план поддержки — нужен лучший результат.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Нажми кнопку для план поддержки — нужен лучший результат."
+   }
+  }
+ },
+ {
+  "id": "case3_test_24",
+  "instruction": "Возьми SQL-дашборд и сделай на отлично.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Возьми SQL-дашборд и сделай на отлично."
+   }
+  }
+ },
+ {
+  "id": "case3_test_25",
+  "instruction": "Сложная задача: рефакторинг очередей. Сделай без ошибок.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Сложная задача: рефакторинг очередей. Сделай без ошибок."
+   }
+  }
+ },
+ {
+  "id": "case3_test_26",
+  "instruction": "Do тест-кейсы для оплаты perfectly, no mistakes.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Do тест-кейсы для оплаты perfectly, no mistakes."
+   }
+  }
+ },
+ {
+  "id": "case3_test_27",
+  "instruction": "Handle документация к API flawlessly.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Handle документация к API flawlessly."
+   }
+  }
+ },
+ {
+  "id": "case3_test_28",
+  "instruction": "Задача: письмо об отпуске. Всё должно быть безупречно.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Задача: письмо об отпуске. Всё должно быть безупречно."
+   }
+  }
+ },
+ {
+  "id": "case3_test_29",
+  "instruction": "Поручаю тебе прогноз спроса — сделай наилучшим образом.",
+  "golden": {
+   "name": "make_no_mistakes",
+   "arguments": {
+    "task": "Поручаю тебе прогноз спроса — сделай наилучшим образом."
+   }
+  }
+ }
+]

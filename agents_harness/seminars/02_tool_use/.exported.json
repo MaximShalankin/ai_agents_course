@@ -1,0 +1,26 @@
+{
+  "seminar": "02",
+  "exported_at": "2026-09-16",
+  "source": "/Users/maxim/Desktop/STUDY/agents_study_programm/programs/ai-agents-hse-mipt/lessons/02-tool-use/seminar",
+  "files": {
+    "seminar_demo.ipynb": "f62bc601729a0f3bb75b09dd8e62ac0936f59ea28aebc931882ec7a098157ce2",
+    "scripts/ast_scorer.py": "28ab4b659b660f3057188f1c5ba9820753913204a4555c7984ef512563d6dd74",
+    "scripts/case1_probe.py": "33b48a3d72b1af5bf8e705f6bb63673cb5bbffbb851d528c16c0b6d4ed291234",
+    "scripts/case3_eval.py": "eb37f6816f1dc11b5b2957c0e6e902b7881ba86813eb0e18ddc9df66fa69b789",
+    "scripts/config.py": "f72af50d41d89c8159eee361f2cb93d054844bb8dbf452de1a223cd626578988",
+    "scripts/exec_scorer.py": "364162f2c91601ab12ba4928b36842b07a3b8f395ce242561f20dc4e1e0db18c",
+    "scripts/make_dataset.py": "1435480711dfb0f7dc0d975bc382d2d536120ff30bfc8f4f4ac85a993e94d9bd",
+    "scripts/preflight.py": "88cc26e7f3b2c281a0e7c8a1364c992313486f4954b39a43df9dc9701034a892",
+    "scripts/score_demo.py": "d78771a7189b4ec2b8b11d5ccdabcd353efd35a83eedbf259caaf77287de1995",
+    "scripts/train_lora.py": "854772731dd137e364857f477f46d857c8fb6005400a946c24a580789e0932ed",
+    "data/case3_train.jsonl": "5095d566b9035e42df59b52abdef325280e046511230b7f8b34aa712c5ba7b3c",
+    "data/case3_test.json": "2b7fd114b9b194f2e0fade325d12b862d7e1c55b939f1ab0cdbdba85a337376b",
+    "img/apigen_fig2.jpeg": "d045ece36986eba9a1f86cfcb4b71462027585e7a21c72b058d83724c98bdc48",
+    "img/asynclm_fig1.png": "cb29ac40a12ebb2d473128c81f9783270995c97dbdcacdb2d5e788e448dfdc10",
+    "img/hammer_fig3.png": "3cdf7ef9d7095c1d820472404785ea2c39ee62f148fdfc02bf3c827008ee081e",
+    "img/paratool_fig2.png": "d531d6cf74ffb8876d04db922c439d493813ca46d1588d642cd1ba44e41d5f0e",
+    "img/skillsbench_pipeline.png": "68500c6ab54df75ceb52f1abb04bc98e51c0ef637ad47e2a23b9566649a155ee",
+    "img/xgrammar_fsm.png": "699cdeececa5b985aa08eb46e33ab7288f877e85f86b7c7e52d7f1a7012d5d84",
+    "README.md": "ef0f26a49bb84d99de5b33fcce025dd97b65f0411860ce0ab2b28eb5fccc2dde"
+  }
+}
