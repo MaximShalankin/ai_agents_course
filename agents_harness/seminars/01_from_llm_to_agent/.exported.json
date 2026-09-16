@@ -1,0 +1,20 @@
+{
+  "seminar": "01",
+  "exported_at": "2026-09-16",
+  "source": "/Users/maxim/Desktop/STUDY/agents_study_programm/programs/ai-agents-hse-mipt/lessons/01-from-llm-to-agent/seminar",
+  "files": {
+    "lesson1_demo.ipynb": "79faf0a6d2e8a7565a05fb5feef4f3c2c59ffb96fe668464a5aa5767630ee2f7",
+    "scripts/bench.py": "c39bf8353b7367a8c413800d9134dca37680a4bdb8c494234bd88d0d518fba03",
+    "scripts/config.py": "b8a949b01ecf6172ae27d9147bdc9b31845877d19e77441873502984065326f8",
+    "scripts/fetch_benches.py": "7c61140f3550c1d282e2a26dc4162de39e3c190de704caa052a6ec766f6bde2e",
+    "scripts/preflight.py": "85b632a8f36ed05f4ff0a67e2ccd728b95b4cf2b0591dc4ae4b5a339ffd955ed",
+    "scripts/run_bench.py": "e8d447047ebd9203c62ea8a73e5775201c6d4c490b4468ee7946e48c2d055d25",
+    "scripts/summarize.py": "6d8d1486154fa21dc80e16388032709ba376a96234f2622fdb24c96b89c13e46",
+    "data/rag.json": "0ffb22ab9f82b0821b96eafe67880ea1f0d1355b54eeac9dfa2cae546edfdbb2",
+    "data/toolcall.json": "241ff3954ad9117a4f30b007526331671138ce39c40c4a900531646ad37a21bb",
+    "img/awq_fig2.png": "8ff221bbc5b55a1ce7d68db27945ada2bb2c1b6dab8cbda45e2a92bf472b1401",
+    "img/paperqa2_fig1.png": "dbee96d6943edd5d792f82e87b480de248fcd4a9fa42b5aac984910014d0e95a",
+    "img/vllm_fig1.png": "27b74165a3567746568363f3f30a541102906218166e911dc8001132eb833844",
+    "README.md": "b9c168c6e9fcb3af3ffeffcfd19a33b75f0adc374e0f4b4865ef381b00dee1ec"
+  }
+}
